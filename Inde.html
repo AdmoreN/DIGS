@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DIGS Salisbury</title>
+
+<link rel="icon" href="favicon.png" type="image/x-icon">
+<link rel="shortcut icon" href="favicon.png" type="image/x-icon">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Tahoma, Arial, sans-serif;
+      background: #ffffff;
+      color: #333;
+    }
+
+    header {
+      background: #157ACE;
+      color: white;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo img {
+      height: 40px;
+      border-radius:50%;
+    }
+
+    nav a {
+      color: white;
+      margin-left: 15px;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .hero {
+      background: #57A7F0;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .hero h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+
+    .hero img {
+      max-width: 220px;
+      margin-top: 20px;
+      border-radius: 10px;
+    }
+
+    .btn {
+      margin: 10px;
+      padding: 12px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    .primary {
+      background: #FBAD27;
+      color: black;
+    }
+
+    .outline {
+      background: transparent;
+      border: 2px solid white;
+      color: white;
+    }
+
+    .section {
+      padding: 30px 20px;
+      text-align: center;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .section img {
+      max-width: 100%;
+      border-radius: 10px;
+      margin-top: 20px;
+    }
+
+    .grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .card {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      padding: 20px;
+      width: 250px;
+    }
+
+    .cta {
+      background: #157ACE;
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+    }
+
+    @media (max-width: 600px) {
+      nav {
+        display: none;
+      }
+
+      .hero h1 {
+        font-size: 2em;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">
+    <img src="DIGS logo.jfif">
+    <h2>DIGS Salisbury</h2>
+  </div>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Services</a>
+    <a href="#">Resources</a>
+    <a href="#">News</a>
+    <a href="#">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Accessibility Made Simple</h1>
+  <p>Helping businesses, councils, and communities create spaces and services that work for everyone.</p>
+
+<a href="https://docs.google.com/document/d/1-UoTttampKTAJHbbtwitucbBgr_zEeRSRooNXaBVqCs/edit?pli=1#heading=h.vk06tpo1v9q2" target="_blank" 
+   aria-label="Book accessibility training (opens in a new tab)">
+  <button class="btn primary">Book a Training</button>
+</a>
+
+ <button class="btn outline" onclick="showMap()">Find a Drop-In Near You</button>
+
+  <br>
+
+  <img
+    src="DIGS members trying new equipment (2).jpg"
+    alt="DIGS members trying new equipment in an accessible public space">
+</section>
+
+<section class="section">
+  <p>
+    DIGS makes accessibility practical. From training and audits to campaigns and community drop-ins,
+    we help organisations remove barriers and include everyone.
+  </p>
+
+  <img
+    src="Team.png"
+    alt="Seven DIGS Team memberse posing together indoors, some seated in wheelchairs, wearing matching accessibility organisation t‑shirts in a community meeting space with leaflets and equipment visible in the background">
+</section>
+
+<section class="section grid">
+  <div class="card">
+    <h3>✅ Training & Support</h3>
+    <p>Practical advice for teams and councils</p>
+  </div>
+
+  <div class="card">
+    <h3>✅ Drop-Ins</h3>
+    <p>Free monthly sessions to discuss accessibility challenges</p>
+  </div>
+
+  <div class="card">
+    <h3>✅ Campaigns & Partnerships</h3>
+    <p>Driving awareness and change locally</p>
+  </div>
+</section>
+
+<section class="cta">
+  <h2>Get Involved with DIGS</h2>
+  <a href="https://docs.google.com/document/d/1-UoTttampKTAJHbbtwitucbBgr_zEeRSRooNXaBVqCs/edit?pli=1#heading=h.vk06tpo1v9q2" target="_blank" 
+   aria-label="Book accessibility training (opens in a new tab)">
+  <button class="btn primary">Book a Training</button>
+</a>
+<button class="btn outline" onclick="showMap()">Find a Drop-In Near You</button>
+  <button class="btn">Read Our News</button>
+  <button class="btn outline">Make a Donation</button>
+</section>
+
+<section class="section" style="background:#f5f5f5">
+  <p>
+    This website is designed with accessibility in mind.
+    We support screen readers, high-contrast visuals, large buttons,
+    and mobile-friendly layouts.
+  </p>
+</section>
+
+<div id="mapPopup" style="
+  display:none;
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.7);
+  z-index:1000;
+">
+
+  <div style="
+    position:relative;
+    width:90%;
+    max-width:800px;
+    margin:50px auto;
+    background:white;
+    padding:10px;
+    border-radius:10px;
+  ">
+
+    <button onclick="hideMap()" style="
+      position:absolute;
+      top:10px;
+      right:10px;
+      font-size:18px;
+      background:none;
+      border:none;
+      cursor:pointer;
+    ">✖</button>
+
+    <iframe
+      src="https://www.google.com/maps/d/embed?mid=1mjtgzlj6-CQC-w1feiutMrIcaD9SJw8&ehbc=2E312F"
+      width="100%"
+      height="500"
+      style="border:0;"
+      allowfullscreen=""
+      loading="lazy">
+    </iframe>
+
+  </div>
+</div>
+
+<footer>
+  <p>Email: info@disabilityinerestgroup.com | Phone: 07425 450 562</p>
+  <p>49 Pinewood Way, Salisbury, SP2 9HX</p>
+  <p>© DIGS Salisbury</p>
+</footer>
+
+<script>
+  document.querySelectorAll("button").forEach(button => {
+    button.addEventListener("focus", () => {
+      button.style.outline = "3px solid #FBAD27";
+    });
+    button.addEventListener("blur", () => {
+      button.style.outline = "none";
+    });
+  });
+
+function showMap() {
+  document.getElementById("mapPopup").style.display = "block";
+}
+
+function hideMap() {
+  document.getElementById("mapPopup").style.display = "none";
+}
+
+</script>
+
+</body>
+</html>
